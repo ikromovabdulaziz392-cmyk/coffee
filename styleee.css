@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    list-style: none;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.all {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ul {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    align-items: center;
+    color: gray;
+    font-size: 22px;
+}
+
+.li {
+    color: gray;
+}
+
+header {
+    padding: 30px;
+    background-color: bisque;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    margin-left: 40px;
+}
+
+.li:hover {
+    transform: translate(8px, 8px);
+}
+
+.good {
+    display: flex;
+    justify-content: space-between;
+}
+.h1{
+    margin-top: 30px;
+    font-size: 40px;
+margin-left: 45px;
+}
+.pp {
+    font-size: 18px;
+    margin-top: 25px;
+    color: rgb(63, 61, 61);
+}
+
+.plan {
+    display: flex;
+    margin-left: 70px;
+    margin-top: 40px;
+    padding: 15px;
+    background-color: green;
+    border-radius: 25px;
+    width: 190px;
+    justify-content: center;
+    align-items: center;
+    font-size: 17px;
+}
+
+.secttt {
+    background-color: bisque;
+    width: 100%;
+    height: 400px;
+}
+
+.ikkinchi {
+    width: 460px;
+    height: 450px;
+    position: relative;
+    bottom: 100px;
+    right: 50px;
+    z-index: 20;
+}
+
+
+.birinchi {
+    width: 500px;
+    height: 280px;
+    position: relative;
+    top: 100px;
+    right: 20px;
+    z-index: 20;
+}
+
+.log {
+    width: 160px;
+    height: 160px;
+    position: relative;
+    z-index: 30;
+    right: 565px;
+    bottom: 110px;
+}
+.coffe {
+    margin-left: 40px;
+}
+.alll{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 80px;
+    margin-right: 50px;
+    height: 400px;
+}
+.sectt{
+    width: 100%;
+    height: 400px;
+}
+.green{
+    width: 400px;
+    height: 400px;
+    margin-left: 50px;
+}
+.h2{
+    font-size: 40px;
+}
+.pppp {
+    font-size: 18px;
+    margin-top: 45px;
+    color: rgb(63, 61, 61);
+}
+.secc{
+    margin-top: 70px;
+    background-color: rgb(228, 168, 78);
+}
+.footer{ 
+    background-color: bisque;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+      width: 100%;
+    height: 80px;
+  padding-left: 50px;
+    padding-right: 50px;
+}
+.insta img{
+    width: 40px;
+    height: 40px;
+    
+}
+.insta{
+    margin-right: 30px;
+    margin-left: 30px;
+}
+.green img{
+    width: 400px;
+    height: 400px;
+}
+.h22{
+    font-size: 40px;
+    margin-top: 55px;
+    margin-left: 55px;
+}
+.pp{
+    margin-left: 55px;
+    
+}
